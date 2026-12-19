@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:sub",
+		"left": {
+			"type": "minecraft:square",
+			"input": {
+				"type": "minecraft:noise",
+				"noise": "ithildor:ridge/limestone_x",
+				"xz_scale": 0.175,
+				"y_scale": 0.0
+			}
+		},
+		"right": {
+			"type": "minecraft:square",
+			"input": {
+				"type": "minecraft:noise",
+				"noise": "ithildor:ridge/limestone_y",
+				"xz_scale": 0.175,
+				"y_scale": 0.0
+			}
+		}
+	}
+}

@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:interval_select",
+    "input": "ithildor:river_base",
+    "thresholds": [0.066666],
+    "functions": [
+        12.5,
+        {
+            "type": "minecraft:spline", "spline": { "coordinate": "ithildor:continents/islands_base", "points":
+            [{"location": 0.4, "derivative": 0.0, "value": 12.5},
+            {"location": 1.0, "derivative": 0.0, "value": 3.75},
+            {"location": 2.0, "derivative": 0.0, "value": 6.25}]}
+        }
+    ]
+}

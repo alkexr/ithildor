@@ -1,0 +1,5 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:continents_adjusted", "points":
+    [{"location": -1.2, "derivative": 0.0, "value": 4.75},
+    {"location": -1.05, "derivative": 0.0, "value": 8.75}]}
+}

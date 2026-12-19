@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:add",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.1, "value": -0.09},
+        {"location": -0.8, "derivative": 0.1, "value": 0.0},
+        {"location": -0.5, "derivative": 0.0, "value": 0.05},
+        {"location": -0.3, "derivative": 0.0, "value": 0.05},
+        {"location": -0.2, "derivative": 0.4, "value": 0.06},
+        {"location": 0.19, "derivative": 0.25, "value": 0.19},
+        {"location": 0.21, "derivative": 0.35, "value": 0.32},
+        {"location": 0.6, "derivative": 0.5, "value": 0.5},
+        {"location": 0.7, "derivative": 0.0, "value": 0.53},
+        {"location": 1.0, "derivative": 0.0, "value": 0.56}]}
+    },
+    "right": {
+        "type": "minecraft:mul",
+        "left": "ithildor:ridge/limestone",
+        "right": {
+            "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridges_folded", "points":
+            [{"location": -0.2, "derivative": 0.0, "value": 0.0},
+            {"location": 0.2, "derivative": 0.0, "value": 0.08},
+            {"location": 0.6, "derivative": 0.0, "value": 0.0}]}
+        }
+    }
+}

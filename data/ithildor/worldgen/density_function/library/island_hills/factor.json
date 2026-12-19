@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:max",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridge/beach_and_river", "points":
+        [{"location": 0.0, "derivative": 0.0, "value": 16.25},
+        {"location": 0.2, "derivative": 0.0, "value": 6.25}]}
+    },
+    "right": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridge/lakes_base", "points":
+        [{"location": 0.5, "derivative": 0.0, "value": 12.5},
+        {"location": 0.7, "derivative": 0.0, "value": 6.25}]}
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:spline","spline":{ "coordinate": "ithildor:ridge/beach_and_river", "points":
+    [{
+    "location": 0.3,
+    "derivative": 0.0,
+    "value": 16.25
+    },{
+    "location": 1.0,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:continents/islands_small", "points":
+        [{"location": 0.3, "derivative": 0.0, "value": 12.5},
+        {"location": 0.5, "derivative": 0.0, "value": 2.125},
+        {"location": 1.0, "derivative": 0.0, "value": 1.625},
+        {"location": 2.0, "derivative": 0.0, "value": 1.125}]}
+    }]}
+}

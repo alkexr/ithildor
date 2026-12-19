@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:mul",
+    "left": {
+        "type": "minecraft:clamp",
+        "min": 0.0,
+        "max": 0.1,
+        "input": "ithildor:ridge/beach_and_river"
+    },
+    "right": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:continents/islands_base", "points":
+        [{"location": 0.4, "derivative": 0.0, "value": 0.0},
+        {"location": 0.8, "derivative": 0.0, "value": 0.75},
+        {"location": 2.0, "derivative": 0.0, "value": 0.0}]}
+    }
+}

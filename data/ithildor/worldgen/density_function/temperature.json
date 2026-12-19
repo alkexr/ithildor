@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:add",
+		"left": "ithildor:temperature_base",
+		"right": {
+			"type": "minecraft:mul",
+			"left": {
+				"type": "minecraft:clamp",
+				"min": -0.02,
+				"max": 0.02,
+				"input": {
+					"type": "minecraft:mul",
+					"left": 0.5,
+					"right": {
+						"type": "minecraft:add",
+						"left": -0.42,
+						"right": "ithildor:temperature_base"
+					}
+				}
+			},
+			"right": "ithildor:ridges_folded"
+		}
+	}
+}

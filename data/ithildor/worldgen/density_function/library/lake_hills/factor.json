@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:add",
+    "left": 12.5,
+    "right": {
+        "type": "minecraft:mul",
+        "left": -12.5,
+        "right": {
+            "type": "minecraft:clamp",
+            "min": 0.0,
+            "max": 0.9,
+            "input": {
+                "type": "minecraft:add",
+                "left": -0.9,
+                "right": {
+                    "type": "minecraft:min",
+                    "left": "ithildor:ridge/lakes_base",
+                    "right": {
+                        "type": "minecraft:mul",
+                        "left": 5.0,
+                        "right": "ithildor:river_base"
+                    }
+                }
+            }
+        }
+    }
+}

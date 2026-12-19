@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:spline",
+    "spline": {
+        "coordinate": {
+            "type": "minecraft:min",
+            "left": {
+                "type": "minecraft:mul",
+                "left": 3.0,
+                "right": "ithildor:river_base"
+            },
+            "right": "ithildor:continents/islands_base"
+        },
+        "points":
+        [{"location": 1.2, "derivative": 0.0, "value": 0.0},
+        {"location": 1.4, "derivative": 0.0, "value": 0.125},
+        {"location": 1.6, "derivative": 0.0, "value": 0.25},
+        {"location": 1.8, "derivative": 0.0, "value": 0.4}]
+    }
+}

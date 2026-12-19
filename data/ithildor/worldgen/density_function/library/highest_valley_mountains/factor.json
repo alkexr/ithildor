@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:river_base", "points":
+    [{
+    "location": 0.1,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.0, "value": 8.75},
+        {"location": -0.8, "derivative": 0.0, "value": 1.25},
+        {"location": 0.0, "derivative": 0.0, "value": 2.25},
+        {"location": 1.0, "derivative": 0.0, "value": 3.75}]}
+    },{
+    "location": 0.5,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.0, "value": 8.75},
+        {"location": -0.8, "derivative": 0.0, "value": 1.25},
+        {"location": -0.5, "derivative": 0.0, "value": 6.25},
+        {"location": 0.0, "derivative": 0.0, "value": 3.75},
+        {"location": 0.2, "derivative": 0.0, "value": 3.75},
+        {"location": 0.57, "derivative": 0.0, "value": 6.25},
+        {"location": 0.63, "derivative": 0.0, "value": 3.75}]}
+    }]}
+}

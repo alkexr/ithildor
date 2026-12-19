@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:add",
+	"left": "ithildor:continents/continents_base",
+	"right": {
+		"type": "minecraft:mul",
+		"left": "ithildor:continents/islands_base",
+		"right": "ithildor:continents/continents_weird"
+	}
+}

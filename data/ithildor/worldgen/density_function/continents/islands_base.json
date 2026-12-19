@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:add",
+		"left": {
+			"type": "minecraft:mul",
+			"left": 1.05,
+			"right": "ithildor:continents/islands_large"
+		},
+		"right": {
+			"type": "minecraft:mul",
+			"left": 0.65,
+			"right": "ithildor:continents/islands_small"
+		}
+	}
+}

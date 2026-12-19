@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:max",
+		"left": -0.666666,
+		"right": {
+			"type": "minecraft:min",
+			"left": 0.666666,
+			"right": "ithildor:weird_base"
+		}
+	}
+}

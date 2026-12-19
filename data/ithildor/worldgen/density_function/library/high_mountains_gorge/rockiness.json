@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:max",
+    "left": 0.0,
+    "right": {
+        "type": "minecraft:min",
+        "left": {
+            "type": "minecraft:spline",
+            "spline": { "coordinate": "ithildor:ridge/limestone", "points":
+            [{
+            "location": 0.0,
+            "derivative": 0.0,
+            "value": { "coordinate": "ithildor:river_base", "points":
+                [{"location": 0.05, "derivative": 0.0, "value": 0.0},
+                {"location": 0.066666, "derivative": -2.0, "value": 0.26},
+                {"location": 0.166666, "derivative": -2.0, "value": 0.06},
+                {"location": 0.2, "derivative": 0.0, "value": 0.05}]}
+            },{
+            "location": 0.4,
+            "derivative": 0.0,
+            "value": { "coordinate": "ithildor:river_base", "points":
+                [{"location": 0.05, "derivative": 0.0, "value": 0.0},
+                {"location": 0.066666, "derivative": -6.0, "value": 0.26},
+                {"location": 0.1, "derivative": -6.0, "value": 0.06},
+                {"location": 0.116666, "derivative": 0.0, "value": 0.05}]}
+            }]}
+        },
+        "right": {
+            "type": "minecraft:mul",
+            "left": 4.0,
+            "right": {
+                "type": "minecraft:add",
+                "left": -0.35,
+                "right": {
+                    "type": "minecraft:add",
+                    "left": "ithildor:ridge/valley_detailed",
+                    "right": {
+                        "type": "minecraft:mul",
+                        "left": 0.13,
+                        "right": "ithildor:ridge/limestone"
+                    }
+                }
+            }
+        }
+    }
+}

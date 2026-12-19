@@ -1,0 +1,35 @@
+{
+    "type": "minecraft:add",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridge/beach_and_river", "points":
+        [{"location": -0.15, "derivative": 0.5, "value": -0.1},
+        {"location": 0.0, "derivative": 0.3, "value": 0.0},
+        {"location": 0.2, "derivative": 0.0, "value": 0.05}]}
+    },
+    "right": {
+        "type": "minecraft:spline",
+        "spline": {
+            "coordinate": {
+                "type": "minecraft:add",
+                "left": {
+                    "type": "minecraft:min",
+                    "left": 2.0,
+                    "right": {
+                        "type": "minecraft:mul",
+                        "left": 7.5,
+                        "right": "ithildor:ridge/beach_and_river"
+                    }
+                },
+                "right": {
+                    "type": "minecraft:min",
+                    "left": 2.0,
+                    "right": "ithildor:ridge/limestone"
+                }
+            },
+            "points":
+            [{"location": 2.2, "derivative": 0.0, "value": 0.0},
+            {"location": 2.3, "derivative": 0.5, "value": 0.05},
+            {"location": 3.5, "derivative": 0.15, "value": 0.35}]
+        }
+    }
+}

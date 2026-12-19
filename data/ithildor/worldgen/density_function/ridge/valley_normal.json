@@ -1,0 +1,32 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:add",
+		"left": {
+			"type": "minecraft:mul",
+			"left": -1.5,
+			"right": {
+				"type": "minecraft:min",
+				"left": "ithildor:ridge/valley_r",
+				"right": {
+					"type": "minecraft:min",
+					"left": "ithildor:ridge/valley_g",
+					"right": "ithildor:ridge/valley_b"
+				}
+			}
+		},
+		"right": {
+			"type": "minecraft:mul",
+			"left": 0.5,
+			"right": {
+				"type": "minecraft:add",
+				"left": "ithildor:ridge/valley_r",
+				"right": {
+					"type": "minecraft:add",
+					"left": "ithildor:ridge/valley_g",
+					"right": "ithildor:ridge/valley_b"
+				}
+			}
+		}
+	}
+}

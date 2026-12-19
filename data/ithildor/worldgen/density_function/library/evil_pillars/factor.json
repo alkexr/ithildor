@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:river_base", "points":
+    [{
+    "location": 0.066666,
+    "derivative": 0.0,
+    "value": 6.25
+    },{
+    "location": 0.1,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridge/limestone", "points":
+        [{"location": 0.0, "derivative": -5.0, "value": 2.375},
+        {"location": 0.8, "derivative": 0.0, "value": 0.5}]}
+    }]}
+}

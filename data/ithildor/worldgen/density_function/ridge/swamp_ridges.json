@@ -1,0 +1,107 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:min",
+		"left": {
+			"type": "minecraft:add",
+			"left": 0.75,
+			"right": "ithildor:ridges_folded"
+		},
+		"right": {
+			"type": "minecraft:max",
+			"left": -0.1,
+			"right": {
+				"type": "minecraft:max",
+				"left": {
+					"type": "minecraft:min",
+					"left": 0.0,
+					"right": {
+						"type": "minecraft:max",
+						"left": {
+							"type": "minecraft:max",
+							"left": {
+								"type": "minecraft:mul",
+								"left": 10.0,
+								"right": {
+									"type": "minecraft:add",
+									"left": -0.4,
+									"right": "ithildor:continents_adjusted"
+								}
+							},
+							"right": {
+								"type": "minecraft:mul",
+								"left": -2.5,
+								"right": {
+									"type": "minecraft:abs",
+									"input": {
+										"type": "minecraft:add",
+										"left": 0.15,
+										"right": "ithildor:continents_adjusted"
+									}
+								}
+							}
+						},
+						"right": {
+							"type": "minecraft:mul",
+							"left": -10.0,
+							"right": {
+								"type": "minecraft:add",
+								"left": -0.5,
+								"right": "ithildor:erosion"
+							}
+						}
+					}
+				},
+				"right": {
+					"type": "minecraft:min",
+					"left": {
+						"type": "minecraft:mul",
+						"left": -20.0,
+						"right": {
+							"type": "minecraft:add",
+							"left": -0.7,
+							"right": "ithildor:erosion"
+						}
+					},
+					"right": {
+						"type": "minecraft:max",
+						"left": {
+							"type": "minecraft:min",
+							"left": {
+								"type": "minecraft:add",
+								"left": -0.6,
+								"right": "ithildor:ridges_folded"
+							},
+							"right": {
+								"type": "minecraft:mul",
+								"left": 2.5,
+								"right": {
+									"type": "minecraft:add",
+									"left": 0.15,
+									"right": "ithildor:continents_adjusted"
+								}
+							}
+						},
+						"right": {
+							"type": "minecraft:min",
+							"left": {
+								"type": "minecraft:add",
+								"left": -0.2,
+								"right": "ithildor:ridges_folded"
+							},
+							"right": {
+								"type": "minecraft:mul",
+								"left": 20.0,
+								"right": {
+									"type": "minecraft:add",
+									"left": -0.1,
+									"right": "ithildor:continents_adjusted"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

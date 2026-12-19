@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:add",
+	"left": "ithildor:continents/continents_weird",
+	"right": {
+		"type": "minecraft:add",
+		"left": {
+			"type": "minecraft:mul",
+			"left": 0.72,
+			"right": "ithildor:continents/continents_large"
+		},
+		"right": {
+			"type": "minecraft:mul",
+			"left": 0.28,
+			"right": "ithildor:continents/continents_small"
+		}
+	}
+}

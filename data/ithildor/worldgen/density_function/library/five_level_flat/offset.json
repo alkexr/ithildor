@@ -1,0 +1,34 @@
+{
+    "type": "minecraft:min",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:river_base", "points":
+        [{"location": 0.0, "derivative": 0.3, "value": -0.08},
+        {"location": 0.066666, "derivative": 1.0, "value": -0.02}]}
+    },
+    "right": {
+        "type": "minecraft:spline",
+        "spline": {
+            "coordinate": {
+                "type": "minecraft:add",
+                "left": "ithildor:river_base",
+                "right": {
+                    "type": "minecraft:mul",
+                    "left": 0.08,
+                    "right": "ithildor:ridge/limestone"
+                }
+            },
+            "points":
+            [{"location": 0.0, "derivative": 0.3, "value": -0.08},
+            {"location": 0.066666, "derivative": 0.3, "value": -0.02},
+            {"location": 0.166666, "derivative": 0.0, "value": 0.02},
+            {"location": 0.6, "derivative": 0.0, "value": 0.02},
+            {"location": 0.8, "derivative": 0.0, "value": 0.13},
+            {"location": 1.3, "derivative": 0.0, "value": 0.13},
+            {"location": 1.5, "derivative": 0.0, "value": 0.24},
+            {"location": 2.0, "derivative": 0.0, "value": 0.24},
+            {"location": 2.2, "derivative": 0.0, "value": 0.35},
+            {"location": 2.7, "derivative": 0.0, "value": 0.35},
+            {"location": 2.9, "derivative": 0.0, "value": 0.46}]
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:add",
+		"left": "ithildor:vegetation_base",
+		"right": {
+			"type": "minecraft:add",
+			"left": {
+				"type": "minecraft:mul",
+				"left": 0.25,
+				"right": "ithildor:continents/islands_large"
+			},
+			"right": {
+				"type": "minecraft:mul",
+				"left": -0.075,
+				"right": "ithildor:river_base"
+			}
+		}
+	}
+}

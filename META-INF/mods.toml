@@ -1,0 +1,20 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="CC BY-NC-SA 4.0"
+issueTrackerURL="https://github.com/alkexr/ithildor/issues"
+
+[[mods]]
+    modId="ithildor"
+    version="1.0.0+26.3"
+    displayName="Ithildor"
+    description="Overhauls overworld terrain generation."
+    logoFile="pack.png"
+    authors="alkexr"
+    displayURL="https://github.com/alkexr/ithildor"
+
+[[dependencies.ithildor]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,26 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:abs",
+		"input": {
+			"type": "minecraft:min",
+			"left": {
+				"type": "minecraft:abs",
+				"input": {
+					"type": "minecraft:sub",
+					"left": "ithildor:ridge/valley_r",
+					"right": "ithildor:ridge/valley_g"
+				}
+			},
+			"right": {
+				"type": "minecraft:sub",
+				"left": {
+					"type": "minecraft:max",
+					"left": "ithildor:ridge/valley_r",
+					"right": "ithildor:ridge/valley_g"
+				},
+				"right": "ithildor:ridge/valley_b"
+			}
+		}
+	}
+}

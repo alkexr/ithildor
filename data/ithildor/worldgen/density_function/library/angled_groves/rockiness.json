@@ -1,0 +1,41 @@
+{
+    "type": "minecraft:min",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -0.2, "derivative": 0.0, "value": 0.0},
+        {"location": 0.0, "derivative": 0.0, "value": 0.2},
+        {"location": 0.4, "derivative": 0.0, "value": 0.2},
+        {"location": 0.6, "derivative": 0.0, "value": 0.05},
+        {"location": 0.7, "derivative": 0.0, "value": 0.1}]}
+    },
+    "right": {
+        "type": "minecraft:spline",
+        "spline": {
+            "coordinate": {
+                "type": "minecraft:add",
+                "left": {
+                    "type": "minecraft:mul",
+                    "left": -1.5,
+                    "right": "ithildor:river_base"
+                },
+                "right": "ithildor:ridges_folded"
+            },
+            "points":
+            [{"location": -4.8, "derivative": 0.0, "value": 0.0},
+            {"location": -4.6, "derivative": 0.0, "value": 0.2},
+            {"location": -4.0, "derivative": 0.0, "value": 0.0},
+            {"location": -3.8, "derivative": 0.0, "value": 0.0},
+            {"location": -3.6, "derivative": 0.0, "value": 0.2},
+            {"location": -3.0, "derivative": 0.0, "value": 0.0},
+            {"location": -2.8, "derivative": 0.0, "value": 0.0},
+            {"location": -2.6, "derivative": 0.0, "value": 0.2},
+            {"location": -2.0, "derivative": 0.0, "value": 0.0},
+            {"location": -1.8, "derivative": 0.0, "value": 0.0},
+            {"location": -1.6, "derivative": 0.0, "value": 0.2},
+            {"location": -1.0, "derivative": 0.0, "value": 0.0},
+            {"location": -0.8, "derivative": 0.0, "value": 0.0},
+            {"location": -0.6, "derivative": 0.0, "value": 0.2},
+            {"location": 0.0, "derivative": 0.0, "value": 0.0}]
+        }
+    }
+}

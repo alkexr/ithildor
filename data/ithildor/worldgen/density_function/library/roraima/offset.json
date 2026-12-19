@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridges_folded", "points":
+    [{"location": -1.0, "derivative": 0.5, "value": -0.1},
+    {"location": -0.85, "derivative": 0.5, "value": 0.0},
+    {"location": -0.7, "derivative": 0.0, "value": 0.04},
+    {"location": -0.55, "derivative": 0.0, "value": 0.04},
+    {"location": -0.5, "derivative": 0.3, "value": 0.05},
+    {"location": 0.11, "derivative": 0.3, "value": 0.26},
+    {"location": 0.14, "derivative": 0.3, "value": 0.4},
+    {"location": 0.61, "derivative": 0.3, "value": 0.57},
+    {"location": 0.64, "derivative": 0.0, "value": 0.7}]}
+}

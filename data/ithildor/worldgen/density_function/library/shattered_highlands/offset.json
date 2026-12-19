@@ -1,0 +1,57 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:continents/islands_base", "points":
+    [{
+    "location": 0.14,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.5, "value": -0.1},
+        {"location": -0.85, "derivative": 0.5, "value": -0.01},
+        {"location": -0.5, "derivative": 0.1, "value": 0.07},
+        {"location": -0.27, "derivative": 0.4, "value": 0.13},
+        {"location": 0.6, "derivative": 0.4, "value": 0.42},
+        {"location": 0.62, "derivative": 0.0, "value": 0.51}]}
+    },{
+    "location": 0.15,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.5, "value": -0.1},
+        {"location": -0.85, "derivative": 0.5, "value": -0.01},
+        {"location": -0.5, "derivative": 0.1, "value": 0.07},
+        {"location": -0.27, "derivative": 0.4, "value": 0.13},
+        {"location": -0.25, "derivative": 0.4, "value": 0.24},
+        {"location": 0.58, "derivative": 0.4, "value": 0.5},
+        {"location": 0.62, "derivative": 0.0, "value": 0.51}]}
+    },{
+    "location": 0.4,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.5, "value": -0.1},
+        {"location": -0.85, "derivative": 0.5, "value": -0.01},
+        {"location": -0.5, "derivative": 0.1, "value": 0.07},
+        {"location": -0.27, "derivative": 0.3, "value": 0.11},
+        {"location": -0.25, "derivative": 0.4, "value": 0.21},
+        {"location": 0.58, "derivative": 0.4, "value": 0.5},
+        {"location": 0.62, "derivative": 0.0, "value": 0.51}]}
+    },{
+    "location": 0.75,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.5, "value": -0.1},
+        {"location": -0.85, "derivative": 0.5, "value": -0.01},
+        {"location": -0.5, "derivative": 0.1, "value": 0.05},
+        {"location": 0.08, "derivative": 0.4, "value": 0.16},
+        {"location": 0.1, "derivative": 0.4, "value": 0.31},
+        {"location": 0.58, "derivative": 0.4, "value": 0.5},
+        {"location": 0.62, "derivative": 0.0, "value": 0.51}]}
+    },{
+    "location": 1.75,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.1, "value": -0.1},
+        {"location": -0.5, "derivative": 0.0, "value": -0.12},
+        {"location": 0.08, "derivative": 0.0, "value": -0.07},
+        {"location": 0.1, "derivative": 0.4, "value": 0.17},
+        {"location": 0.58, "derivative": 0.4, "value": 0.5},
+        {"location": 0.62, "derivative": 0.0, "value": 0.51}]}
+    }]}
+}

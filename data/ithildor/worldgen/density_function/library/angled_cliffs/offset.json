@@ -1,0 +1,71 @@
+{
+    "type": "minecraft:min",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.0, "value": -0.08},
+        {"location": -0.85, "derivative": 0.4, "value": -0.02}]}
+    },
+    "right": {
+        "type": "minecraft:max",
+        "left": 0.03,
+        "right": {
+            "type": "minecraft:add",
+            "left": {
+                "type": "minecraft:add",
+                "left": -0.05,
+                "right": {
+                    "type": "minecraft:mul",
+                    "left": 0.35,
+                    "right": "ithildor:river_base"
+                }
+            },
+            "right": {
+                "type": "minecraft:spline",
+                "spline": {
+                    "coordinate": {
+                        "type": "minecraft:add",
+                        "left": {
+                            "type": "minecraft:add",
+                            "left": {
+                                "type": "minecraft:mul",
+                                "left": -0.6,
+                                "right": "ithildor:river_base"
+                            },
+                            "right": {
+                                "type": "minecraft:min",
+                                "left": 0.6,
+                                "right": {
+                                    "type": "minecraft:mul",
+                                    "left": 0.5,
+                                    "right": "ithildor:river_base"
+                                }
+                            }
+                        },
+                        "right": {
+                            "type": "minecraft:add",
+                            "left": "ithildor:ridge/valley_detailed",
+                            "right": {
+                                "type": "minecraft:mul",
+                                "left": 0.1,
+                                "right": "ithildor:ridge/limestone"
+                            }
+                        }
+                    },
+                    "points":
+                    [{"location": -0.6, "derivative": 0.0, "value": -2.0},
+                    {"location": -0.54, "derivative": 0.0, "value": -0.8},
+                    {"location": -0.4, "derivative": 0.0, "value": -0.8},
+                    {"location": -0.34, "derivative": 0.0, "value": -0.62},
+                    {"location": -0.2, "derivative": 0.0, "value": -0.62},
+                    {"location": -0.14, "derivative": 0.0, "value": -0.44},
+                    {"location": 0.0, "derivative": 0.0, "value": -0.44},
+                    {"location": 0.06, "derivative": 0.0, "value": -0.28},
+                    {"location": 0.2, "derivative": 0.0, "value": -0.28},
+                    {"location": 0.26, "derivative": 0.0, "value": -0.13},
+                    {"location": 0.4, "derivative": 0.0, "value": -0.13},
+                    {"location": 0.46, "derivative": 0.0, "value": 0.0}]
+                }
+            }
+        }
+    }
+}

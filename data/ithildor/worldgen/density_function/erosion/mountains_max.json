@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:max",
+		"left": "ithildor:erosion/mountains_x",
+		"right": "ithildor:erosion/mountains_y"
+	}
+}

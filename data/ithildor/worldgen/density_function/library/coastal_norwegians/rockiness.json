@@ -1,0 +1,5 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridge/coastal", "points":
+    [{"location": 0.4, "derivative": 0.0, "value": 0.0},
+    {"location": 1.0, "derivative": 0.0, "value": 0.125}]}
+}

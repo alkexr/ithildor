@@ -1,0 +1,121 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:max",
+		"left": 0.166666,
+		"right": {
+			"type": "minecraft:add",
+			"left": 0.156666,
+			"right": {
+				"type": "minecraft:add",
+				"left": {
+					"type": "minecraft:abs",
+					"input": {
+						"type": "minecraft:add",
+						"left": -0.51,
+						"right": {
+							"type": "minecraft:abs",
+							"input": {
+								"type": "minecraft:add",
+								"left": -0.51,
+								"right": {
+									"type": "minecraft:abs",
+									"input": {
+										"type": "minecraft:add",
+										"left": "ithildor:ridge/valley_folds",
+										"right": {
+											"type": "minecraft:add",
+											"left": {
+												"type": "minecraft:clamp",
+												"min": -0.51,
+												"max": 0.0,
+												"input": {
+													"type": "minecraft:add",
+													"left": -1.785,
+													"right": {
+														"type": "minecraft:add",
+														"left": "ithildor:ridge/valley_normal",
+														"right": {
+															"type": "minecraft:mul",
+															"left": -0.5,
+															"right": "ithildor:ridge/valley_folds"
+														}
+													}
+												}
+											},
+											"right": {
+												"type": "minecraft:clamp",
+												"min": -0.51,
+												"max": 0.0,
+												"input": {
+													"type": "minecraft:add",
+													"left": -0.765,
+													"right": {
+														"type": "minecraft:add",
+														"left": "ithildor:ridge/valley_normal",
+														"right": {
+															"type": "minecraft:mul",
+															"left": -0.5,
+															"right": "ithildor:ridge/valley_folds"
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"right": {
+					"type": "minecraft:add",
+					"left": -0.51,
+					"right": {
+						"type": "minecraft:min",
+						"left": 0.51,
+						"right": {
+							"type": "minecraft:max",
+							"left": {
+								"type": "minecraft:abs",
+								"input": {
+									"type": "minecraft:add",
+									"left": -1.02,
+									"right": "ithildor:ridge/valley_base"
+								}
+							},
+							"right": {
+								"type": "minecraft:max",
+								"left": {
+									"type": "minecraft:add",
+									"left": "ithildor:ridge/valley_normal",
+									"right": {
+										"type": "minecraft:mul",
+										"left": -0.5,
+										"right": "ithildor:ridge/valley_base"
+									}
+								},
+								"right": {
+									"type": "minecraft:abs",
+									"input": {
+										"type": "minecraft:add",
+										"left": -1.02,
+										"right": {
+											"type": "minecraft:add",
+											"left": "ithildor:ridge/valley_normal",
+											"right": {
+												"type": "minecraft:mul",
+												"left": 0.5,
+												"right": "ithildor:ridge/valley_base"
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

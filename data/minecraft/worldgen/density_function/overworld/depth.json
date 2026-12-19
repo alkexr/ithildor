@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:cache",
+    "input": {
+        "type": "minecraft:add",
+        "left": {
+            "type": "minecraft:gradient",
+			"axis": "y",
+            "from_value": 1.5,
+            "from_coordinate": -64,
+            "to_value": -1.5,
+            "to_coordinate": 320
+        },
+        "right": "minecraft:overworld/offset"
+    }
+}

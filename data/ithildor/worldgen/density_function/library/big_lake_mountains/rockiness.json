@@ -1,0 +1,54 @@
+{
+    "type": "minecraft:spline",
+    "spline": {
+        "coordinate": {
+            "type": "minecraft:min",
+            "left": "ithildor:ridges_folded",
+            "right": {
+                "type": "minecraft:add",
+                "left": 0.5,
+                "right": {
+                    "type": "minecraft:mul",
+                    "left": {
+                        "type": "minecraft:add",
+                        "left": -0.5,
+                        "right": "ithildor:ridges_folded"
+                    },
+                    "right": {
+                        "type": "minecraft:add",
+                        "left": 2.0,
+                        "right": {
+                            "type": "minecraft:max",
+                            "left": -1.0,
+                            "right": {
+                                "type": "minecraft:mul",
+                                "left": -2.0,
+                                "right": {
+                                    "type": "minecraft:max",
+                                    "left": "ithildor:ridge/lakes_large",
+                                    "right": {
+                                        "type": "minecraft:add",
+                                        "left": 2.0,
+                                        "right": {
+                                            "type": "minecraft:mul",
+                                            "left": -3.0,
+                                            "right": "ithildor:river_base"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "points":
+        [{"location": -0.85, "derivative": 0.0, "value": 0.0},
+        {"location": -0.75, "derivative": 0.0, "value": 0.075},
+        {"location": -0.5, "derivative": 0.0, "value": 0.0},
+        {"location": -0.3, "derivative": 0.0, "value": 0.125},
+        {"location": 0.2, "derivative": 0.0, "value": 0.075},
+        {"location": 0.5, "derivative": 0.0, "value": 0.0},
+        {"location": 1.0, "derivative": 0.0, "value": 0.125}]
+    }
+}

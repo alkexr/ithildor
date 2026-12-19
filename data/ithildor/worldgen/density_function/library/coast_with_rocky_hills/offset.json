@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:add",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridge/beach_and_river", "points":
+        [{"location": -0.01, "derivative": 0.8, "value": -0.01},
+        {"location": 0.0, "derivative": 0.1, "value": 0.0}]}
+    },
+    "right": {
+        "type": "minecraft:spline",
+        "spline": {
+            "coordinate": {
+                "type": "minecraft:min",
+                "left": "ithildor:continents/islands_base",
+                "right": {
+                    "type": "minecraft:mul",
+                    "left": 2.0,
+                    "right": "ithildor:ridge/beach_and_river"
+                }
+            },
+            "points":
+            [{"location": 1.0, "derivative": 0.0, "value": 0.0},
+            {"location": 1.2, "derivative": 0.3, "value": 0.09},
+            {"location": 1.7, "derivative": 0.2, "value": 0.28}]
+        }
+    }
+}

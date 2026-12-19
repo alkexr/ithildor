@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:mul",
+	"left": 0.1,
+	"right": {
+		"type": "minecraft:clamp",
+		"min": 0.0,
+		"max": 0.95,
+		"input": {
+			"type": "minecraft:add",
+			"left": -0.05,
+			"right": {
+				"type": "minecraft:abs",
+				"input": "ithildor:weird_base"
+			}
+		}
+	}
+}

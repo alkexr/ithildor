@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:noise",
+		"noise": "ithildor:ridge/valley_r",
+		"xz_scale": 0.175,
+		"y_scale": 0.0
+	}
+}

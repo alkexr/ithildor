@@ -1,0 +1,30 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:continents/islands_large", "points":
+    [{
+    "location": 0.0,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -0.5, "derivative": 0.0, "value": 0.0},
+        {"location": -0.2, "derivative": 0.0, "value": 0.1},
+        {"location": 0.53, "derivative": 0.0, "value": 0.1},
+        {"location": 0.61, "derivative": 0.0, "value": 0.05}]}
+    },{
+    "location": 0.5,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": 0.0, "derivative": 0.0, "value": 0.0},
+        {"location": 0.2, "derivative": 0.0, "value": 0.15},
+        {"location": 0.4, "derivative": 0.0, "value": 0.1},
+        {"location": 0.58, "derivative": 0.0, "value": 0.1},
+        {"location": 0.61, "derivative": 0.0, "value": 0.05}]}
+    },{
+    "location": 1.0,
+    "derivative": 0.0,
+    "value": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -0.2, "derivative": 0.0, "value": 0.0},
+        {"location": 0.0, "derivative": 0.0, "value": 0.2},
+        {"location": 0.4, "derivative": 0.0, "value": 0.1},
+        {"location": 0.58, "derivative": 0.0, "value": 0.1},
+        {"location": 0.61, "derivative": 0.0, "value": 0.05}]}
+    }]}
+}

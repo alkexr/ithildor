@@ -1,0 +1,7 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridges_signed", "points":
+    [{"location": -2.0, "derivative": 0.0, "value": 0.39},
+    {"location": -1.5, "derivative": 0.0, "value": 0.0},
+    {"location": 1.5, "derivative": 0.0, "value": 0.0},
+    {"location": 2.0, "derivative": 0.0, "value": 0.21}]}
+}

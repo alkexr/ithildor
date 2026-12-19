@@ -1,0 +1,68 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:clamp",
+		"min": -0.666666,
+		"max": 0.666666,
+		"input": {
+			"type": "minecraft:add",
+			"left": {
+				"type": "minecraft:add",
+				"left": {
+					"type": "minecraft:mul",
+					"left": 0.166666,
+					"right": "ithildor:weird_base_clamped"
+				},
+				"right": {
+					"type": "minecraft:clamp",
+					"min": -0.055555,
+					"max": 0.055555,
+					"input": {
+						"type": "minecraft:mul",
+						"left": 0.733333,
+						"right": "ithildor:weird_base_clamped"
+					}
+				}
+			},
+			"right": {
+				"type": "minecraft:mul",
+				"left": {
+					"type": "minecraft:add",
+					"left": -0.166666,
+					"right": "ithildor:ridge/valley_detailed"
+				},
+				"right": {
+					"type": "minecraft:add",
+					"left": {
+						"type": "minecraft:mul",
+						"left": 1.2,
+						"right": "ithildor:weird_base_clamped"
+					},
+					"right": {
+						"type": "minecraft:add",
+						"left": {
+							"type": "minecraft:clamp",
+							"min": -0.466666,
+							"max": 0.466666,
+							"input": {
+								"type": "minecraft:mul",
+								"left": 2.8,
+								"right": "ithildor:weird_base_clamped"
+							}
+						},
+						"right": {
+							"type": "minecraft:clamp",
+							"min": -0.266666,
+							"max": 0.266666,
+							"input": {
+								"type": "minecraft:mul",
+								"left": -4.0,
+								"right": "ithildor:weird_base_clamped"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

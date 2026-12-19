@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Specification-Title: ithildor
+Specification-Vendor: alkexr
+Specification-Version: 1.0.0+26.3
+Implementation-Title: ithildor
+Implementation-Vendor: alkexr
+Implementation-Version: 1.0.0+26.3

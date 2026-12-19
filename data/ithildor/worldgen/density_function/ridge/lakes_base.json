@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:add",
+		"left": {
+			"type": "minecraft:abs",
+			"input": "ithildor:continents/islands_small_x"
+		},
+		"right": {
+			"type": "minecraft:abs",
+			"input": "ithildor:continents/islands_small_y"
+		}
+	}
+}

@@ -1,0 +1,85 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:spline",
+		"spline": { "coordinate": "ithildor:continents/continents_base", "points":
+			[{
+			"location": 0.0,
+			"derivative": 0.0,
+			"value": { "coordinate": "ithildor:variation/variation_a", "points":
+				[{
+				"location": -1.0,
+				"derivative": 0.0,
+				"value": -0.9
+				},{
+				"location": 1.0,
+				"derivative": 0.0,
+				"value": -1.2
+				}]}
+			},{
+			"location": 0.05,
+			"derivative": 0.0,
+			"value": { "coordinate": "ithildor:continents", "points":
+				[{
+				"location": 0.0,
+				"derivative": 0.0,
+				"value": -0.8
+				},{
+				"location": 0.17,
+				"derivative": 4.0,
+				"value": -0.4
+				},{
+				"location": 0.25,
+				"derivative": 2.5,
+				"value": -0.15
+				},{
+				"location": 0.35,
+				"derivative": 1.0,
+				"value": 0.0
+				},{
+				"location": 0.55,
+				"derivative": 0.0,
+				"value": 0.1
+				}]}
+			},{
+			"location": 0.25,
+			"derivative": 0.0,
+			"value": { "coordinate": "ithildor:continents", "points":
+				[{
+				"location": 0.0,
+				"derivative": 0.0,
+				"value": -0.8
+				},{
+				"location": 0.17,
+				"derivative": 4.0,
+				"value": -0.4
+				},{
+				"location": 0.25,
+				"derivative": 2.5,
+				"value": -0.15
+				},{
+				"location": 0.35,
+				"derivative": 1.0,
+				"value": 0.0
+				},{
+				"location": 0.55,
+				"derivative": 0.0,
+				"value": 0.1
+				}]}
+			},{
+			"location": 0.35,
+			"derivative": 1.5,
+			"value": { "coordinate": "ithildor:continents/islands_base", "points":
+				[{
+				"location": 0.0,
+				"derivative": 0.0,
+				"value": 0.15
+				},{
+				"location": 1.0,
+				"derivative": 0.0,
+				"value": 0.22
+				}]}
+			}]
+		}
+	}
+}

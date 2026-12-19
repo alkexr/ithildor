@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:min",
+		"left": {
+			"type": "minecraft:abs",
+			"input": {
+				"type": "minecraft:sub",
+				"left": "ithildor:ridge/river_x",
+				"right": "ithildor:ridge/river_y"
+			}
+		},
+		"right": {
+			"type": "minecraft:sub",
+			"left": {
+				"type": "minecraft:max",
+				"left": "ithildor:ridge/river_x",
+				"right": "ithildor:ridge/river_y"
+			},
+			"right": "ithildor:ridge/river_z"
+		}
+	}
+}

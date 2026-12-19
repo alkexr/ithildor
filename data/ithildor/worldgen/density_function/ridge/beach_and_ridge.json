@@ -1,0 +1,29 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:min",
+		"left": {
+			"type": "minecraft:add",
+			"left": 0.8,
+			"right": "ithildor:ridges_folded"
+		},
+		"right": {
+			"type": "minecraft:mul",
+			"left": 6.0,
+			"right": {
+				"type": "minecraft:add",
+				"left": "ithildor:continents_adjusted",
+				"right": {
+					"type": "minecraft:clamp",
+					"min": 0.1,
+					"max": 0.15,
+					"input": {
+						"type": "minecraft:mul",
+						"left": -1.0,
+						"right": "ithildor:continents_adjusted"
+					}
+				}
+			}
+		}
+	}
+}

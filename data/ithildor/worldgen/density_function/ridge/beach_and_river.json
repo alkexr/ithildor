@@ -1,0 +1,54 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:min",
+		"left": {
+			"type": "minecraft:add",
+			"left": -0.2,
+			"right": {
+				"type": "minecraft:mul",
+				"left": 3.0,
+				"right": "ithildor:river_base"
+			}
+		},
+		"right": {
+			"type": "minecraft:mul",
+			"left": 6.0,
+			"right": {
+				"type": "minecraft:sub",
+				"left": {
+					"type": "minecraft:add",
+					"left": 0.15,
+					"right": "ithildor:continents_adjusted"
+				},
+				"right": {
+					"type": "minecraft:clamp",
+					"min": 0.0,
+					"max": 0.05,
+					"input": {
+						"type": "minecraft:mul",
+						"left": {
+							"type": "minecraft:add",
+							"left": 0.15,
+							"right": "ithildor:continents_adjusted"
+						},
+						"right": {
+							"type": "minecraft:clamp",
+							"min": 0.4,
+							"max": 1.0,
+							"input": {
+								"type": "minecraft:add",
+								"left": 1.35,
+								"right": {
+									"type": "minecraft:mul",
+									"left": -1.5,
+									"right": "ithildor:ridges_folded"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

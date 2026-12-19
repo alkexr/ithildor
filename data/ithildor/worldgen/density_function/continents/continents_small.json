@@ -1,0 +1,30 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type": "minecraft:abs",
+		"input": {
+			"type": "minecraft:sub",
+			"left": {
+				"type": "minecraft:square",
+				"input": "ithildor:continents/continents_small_x"
+			},
+			"right": {
+				"type": "minecraft:square",
+				"input": {
+					"type": "minecraft:add",
+					"left": {
+						"type": "minecraft:noise",
+						"noise": "ithildor:continent/continent_small_y",
+						"xz_scale": 0.25,
+						"y_scale": 0.0
+					},
+					"right": {
+						"type": "minecraft:mul",
+						"left": 0.5,
+						"right": "ithildor:vegetation_base"
+					}
+				}
+			}
+		}
+	}
+}

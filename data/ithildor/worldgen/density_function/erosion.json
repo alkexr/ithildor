@@ -1,0 +1,112 @@
+{
+	"type": "minecraft:cache",
+	"input": {
+		"type":	"minecraft:add",
+		"left": {
+			"type": "minecraft:add",
+			"left": {
+				"type": "minecraft:mul",
+				"left": 0.03,
+				"right": "ithildor:continents/islands_small_x"
+			},
+			"right": {
+				"type": "minecraft:mul",
+				"left": -0.1,
+				"right": "ithildor:river_base"
+			}
+		},
+		"right": {
+			"type": "minecraft:min",
+			"left": {
+				"type": "minecraft:add",
+				"left": 0.5,
+				"right": "ithildor:erosion/swamps"
+			},
+			"right": {
+				"type": "minecraft:add",
+				"left": {
+					"type": "minecraft:add",
+					"left": 0.325,
+					"right": {
+						"type":	"minecraft:mul",
+						"left": -0.4,
+						"right": {
+							"type": "minecraft:abs",
+							"input": "ithildor:continents/continents_small_x"
+						}
+					}
+				},
+				"right": {
+					"type": "minecraft:spline",
+					"spline": { "coordinate": "ithildor:erosion/mountains_max", "points":
+						[{
+						"location": 0.0,
+						"derivative": 0.0,
+						"value": -0.05
+						},{
+						"location": 0.25,
+						"derivative": 0.0,
+						"value": { "coordinate": "ithildor:erosion/mountains_min", "points":
+							[{
+							"location": 0.0,
+							"derivative": 0.0,
+							"value": -0.2
+							},{
+							"location": 0.2,
+							"derivative": 0.0,
+							"value": 0.0
+							}]}
+						},{
+						"location": 0.5,
+						"derivative": 0.0,
+						"value": { "coordinate": "ithildor:erosion/mountains_min", "points":
+							[{
+							"location": 0.0,
+							"derivative": 0.5,
+							"value": -0.4
+							},{
+							"location": 0.5,
+							"derivative": 0.5,
+							"value": 0.0
+							}]}
+						},{
+						"location": 0.75,
+						"derivative": 0.0,
+						"value": { "coordinate": "ithildor:erosion/mountains_min", "points":
+							[{
+							"location": 0.0,
+							"derivative": 1.25,
+							"value": -0.6
+							},{
+							"location": 0.5,
+							"derivative": 0.75,
+							"value": 0.0
+							},{
+							"location": 0.75,
+							"derivative": 0.0,
+							"value": 0.25
+							}]}
+						},{
+						"location": 1.0,
+						"derivative": 0.0,
+						"value": { "coordinate": "ithildor:erosion/mountains_min", "points":
+							[{
+							"location": 0.0,
+							"derivative": 1.0,
+							"value": -0.8
+							},{
+							"location": 0.6,
+							"derivative": 0.75,
+							"value": 0.0
+							},{
+							"location": 1.0,
+							"derivative": 1.2,
+							"value": 0.4
+							}]}
+						}]
+					}
+				}
+			}
+		}
+	}
+}

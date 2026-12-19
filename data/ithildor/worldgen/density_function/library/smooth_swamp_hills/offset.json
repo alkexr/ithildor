@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridge/swamp_ridges", "points":
+    [{
+    "location": -0.25,
+    "derivative": 0.5,
+    "value": -0.1
+    },{
+    "location": -0.1,
+    "derivative": 0.3,
+    "value": { "coordinate": "ithildor:ridge/valley_detailed", "points":
+        [{"location": 0.166666, "derivative": 1.0, "value": -0.05},
+        {"location": 0.233333, "derivative": 0.0, "value": -0.015}]}
+    },{
+    "location": 0.0,
+    "derivative": 0.4,
+    "value": 0.02
+    },{
+    "location": 0.8,
+    "derivative": 0.0,
+    "value": 0.22
+    }]}
+}

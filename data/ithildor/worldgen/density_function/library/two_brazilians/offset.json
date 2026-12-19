@@ -1,0 +1,44 @@
+{
+    "type": "minecraft:max",
+    "left": {
+        "type": "minecraft:spline", "spline": { "coordinate": "ithildor:ridges_folded", "points":
+        [{"location": -1.0, "derivative": 0.1, "value": -0.09},
+        {"location": -0.85, "derivative": 0.4, "value": -0.02},
+        {"location": -0.75, "derivative": 0.0, "value": 0.01},
+        {"location": -0.5, "derivative": 0.0, "value": 0.01},
+        {"location": -0.3, "derivative": 0.3, "value": 0.05},
+        {"location": 0.57, "derivative": 0.3, "value": 0.41},
+        {"location": 0.6, "derivative": 0.0, "value": 0.53},
+        {"location": 1.0, "derivative": 0.0, "value": 0.57}]}
+    },
+    "right": {
+        "type": "minecraft:spline",
+        "spline": {
+            "coordinate": {
+                "type": "minecraft:add",
+                "left": {
+                    "type": "minecraft:mul",
+                    "left": 0.15,
+                    "right": "ithildor:ridges_folded"
+                },
+                "right": {
+                    "type": "minecraft:mul",
+                    "left": "ithildor:ridge/lakes_base",
+                    "right": {
+                        "type": "minecraft:min",
+                        "left": 1.0,
+                        "right": {
+                            "type": "minecraft:mul",
+                            "left": 3.0,
+                            "right": "ithildor:river_base"
+                        }
+                    }
+                }
+            },
+            "points":
+            [{"location": 0.2, "derivative": 0.0, "value": -0.05},
+            {"location": 0.8, "derivative": 0.3, "value": 0.17},
+            {"location": 0.85, "derivative": 0.03, "value": 0.27}]
+        }
+    }
+}

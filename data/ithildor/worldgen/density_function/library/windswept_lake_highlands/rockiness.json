@@ -1,0 +1,30 @@
+{
+    "type": "minecraft:spline",
+    "spline": {
+        "coordinate": {
+            "type": "minecraft:min",
+            "left": {
+                "type": "minecraft:add",
+                "left": "ithildor:ridge/lakes_base",
+                "right": {
+                    "type": "minecraft:add",
+                    "left": -0.4,
+                    "right": {
+                        "type": "minecraft:max",
+                        "left": 0.2,
+                        "right": "ithildor:ridge/lakes_large"
+                    }
+                }
+            },
+            "right": {
+                "type": "minecraft:mul",
+                "left": 3.0,
+                "right": "ithildor:river_base"
+            }
+        },
+        "points":
+        [{"location": 0.3, "derivative": 0.0, "value": 0.0},
+        {"location": 0.6, "derivative": 0.0, "value": 0.5},
+        {"location": 0.9, "derivative": 0.0, "value": 0.0}]
+    }
+}
