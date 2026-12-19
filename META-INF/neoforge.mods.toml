@@ -5,7 +5,7 @@ issueTrackerURL="https://github.com/alkexr/ithildor/issues"
 
 [[mods]]
     modId="ithildor"
-    version="1.0.0+26.3"
+    version="1.1.0+26.4"
     displayName="Ithildor"
     description="Overhauls overworld terrain generation."
     logoFile="pack.png"
@@ -15,6 +15,6 @@ issueTrackerURL="https://github.com/alkexr/ithildor/issues"
 [[dependencies.ithildor]]
     modId="minecraft"
     mandatory=true
-    versionRange="[26.3,)"
+    versionRange="[26.4,)"
     ordering="AFTER"
     side="BOTH"

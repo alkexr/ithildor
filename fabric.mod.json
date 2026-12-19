@@ -1,7 +1,7 @@
 {
     "schemaVersion": 1,
     "id": "ithildor",
-    "version": "1.0.0+26.3",
+    "version": "1.1.0+26.4",
     "name": "Ithildor",
     "description": "Overhauls overworld terrain generation.",
     "authors": [
@@ -14,7 +14,7 @@
     "license": "CC BY-NC-SA 4.0",
     "icon": "pack.png",
     "depends": {
-        "minecraft": ">=26.3",
-        "fabric-api": ">=0.169.0+26.3"
+        "minecraft": ">=26.4",
+        "fabric-api": ">=0.169.4+26.4"
     }
 }
